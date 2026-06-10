@@ -1,0 +1,39 @@
+{
+  "name": "sisb-main-vue",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3002",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0",
+    "pinia": "^2.3.1",
+    "vue-i18n": "^10.0.5",
+    "vue-sonner": "^1.3.2",
+    "@vueuse/core": "^12.4.0",
+    "axios": "^1.7.9",
+    "zustand": "^5.0.3",
+    "lucide-vue-next": "^0.469.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.6.0",
+    "radix-vue": "^1.9.9",
+    "@internationalized/date": "^3.7.0",
+    "chart.js": "^4.4.7",
+    "vue-chartjs": "^5.3.2",
+    "date-fns": "^4.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.11",
+    "vue-tsc": "^2.2.0",
+    "typescript": "^5.7.3",
+    "tailwindcss": "^3.4.17",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.1",
+    "@tailwindcss/forms": "^0.5.10"
+  }
+}
